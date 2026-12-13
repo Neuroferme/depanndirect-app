@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "apk_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.apk",
+  "exe_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.exe",
+  "sha256_exe": "a443a2e7cbf763dc4080e0d8fdfac4994405d44eedeb8ca68f7c42112d2eb639",
+  "notes": "Version 1.1"
+}
