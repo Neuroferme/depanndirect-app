@@ -1,7 +1,7 @@
 {
   "version": 3,
   "apk_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.apk",
-  "exe_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.exe",
+  "exe_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/Depann.Direct.exe",
   "sha256_exe": "0abf713117726c91a872a18d3dfea4ad86e45e23bef2857aaf086c1829baddb7",
   "notes": "Version 1.2 : suppression de la webcam, ajout du nom pour les PC enregistres"
 }
