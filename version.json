@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "apk_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.apk",
   "exe_url": "https://raw.githubusercontent.com/Neuroferme/depanndirect-app/main/Depann.Direct.exe",
-  "sha256_exe": "323909509c60897d03a85c7eef2ee8d4947e928358ad805eeac2467599a66f14",
-  "notes": "Version 1.5 : mise a jour automatique plus fiable"
+  "sha256_exe": "8143ad884ae5e59dc440969672060179055e400d48a22f2708bc762d69373434",
+  "notes": "Version 1.6 : le clavier et le copier-coller (Ctrl+V) marchent maintenant sur le PC controle"
 }
