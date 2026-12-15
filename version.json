@@ -1,7 +1,7 @@
 {
-  "version": 5,
+  "version": 6,
   "apk_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.apk",
   "exe_url": "https://raw.githubusercontent.com/Neuroferme/depanndirect-app/main/Depann.Direct.exe",
-  "sha256_exe": "c6a4135f791747ab21588bbf3cdab8d65e01adc60f7aa376efdec8f069745f18",
-  "notes": "Version 1.4 : image plus nette, bandeau qui s'efface pres de la souris, relance corrigee apres mise a jour"
+  "sha256_exe": "323909509c60897d03a85c7eef2ee8d4947e928358ad805eeac2467599a66f14",
+  "notes": "Version 1.5 : mise a jour automatique plus fiable"
 }
