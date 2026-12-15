@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "apk_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/DepannDirect.apk",
-  "exe_url": "https://github.com/Neuroferme/depanndirect-app/releases/latest/download/Depann.Direct.exe",
-  "sha256_exe": "0abf713117726c91a872a18d3dfea4ad86e45e23bef2857aaf086c1829baddb7",
-  "notes": "Version 1.2 : suppression de la webcam, ajout du nom pour les PC enregistres"
+  "exe_url": "https://raw.githubusercontent.com/Neuroferme/depanndirect-app/main/Depann.Direct.exe",
+  "sha256_exe": "c3e62d3e8b6efef615052460d362745d55477dcefdb740843c1fe7be67bd7b64",
+  "notes": "Version 1.3 : bandeau rouge sur l'ecran de la personne aidee pendant que le depanneur est connecte"
 }
