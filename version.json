@@ -2,6 +2,6 @@
     "version":  9,
     "apk_url":  "https://raw.githubusercontent.com/Neuroferme/depanndirect-app/main/DepannDirect.apk",
     "exe_url":  "https://raw.githubusercontent.com/Neuroferme/depanndirect-app/main/Depann.Direct.exe",
-    "sha256_exe":  "c4493cfd548aa4f90b441df66fe02f85861dd8f5bc93bce82ead6b032d3fd898",
+    "sha256_exe":  "12e9962d6461021f64172f2bddc6b6ecfe02abf56a39ce8c65500fdf74f326d4",
     "notes":  "Version 1.8 PC : copier-coller bidirectionnel instantane entre les deux PC"
 }
